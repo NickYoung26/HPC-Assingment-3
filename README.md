@@ -48,6 +48,7 @@ sbatcht4 - 1 core Job script
 sbatcht4mpi.sh - mpi job script
 
 task4-slurm-7247498.out - timing of single core task 4 calculations.
+
 task4mpi-slurm-7247742.out - timing of 16 core task 4 calculations.
 
 TASK 5
